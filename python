@@ -1,0 +1,66 @@
+print("hey")
+print("hii")
+
+# VARIABLES
+
+# to go to next line at sequence use '''
+
+print('''hi how are you 
+      are you fine boy ''')
+
+# # VARIABLES (like container that stores data)
+
+name = "akshat"
+print("my name is ",name)
+
+# name = "akshat"
+# x = 10
+#  print(name + x)   gives wrong output cz int and string data types
+
+firstname = "akshat"
+
+x = 10
+y = 11
+
+print(x+y)
+print(name)
+
+c = "3"
+print(firstname + c)
+
+# Backslash '\' helps to move us to next line OR add a bracket in the start and in the end
+
+total_sum = 10+20\
+            +30+40+50+60 
+          # OR
+          # (10+20
+          #  +30+40+50+60 ) it also works
+
+print(total_sum)
+
+# SWAP NUMBERS
+
+a = 25
+b = 45
+
+a , b = b , a 
+
+print(a,b)
+
+# CELSIUS to FAHRENHEIT
+
+celsius = float(input("enter the temp: "))
+
+fahrenheit = (celsius * 1.8) + 32
+
+print("The temp in fah is: ", fahrenheit)
+
+# SIMPLE INTEREST
+
+principal = float(input("Enter the principal: "))
+rate = float(input("Enter the rate: "))
+time = float(input("Enter the time: "))
+
+simple_intrest = (principal * rate * time) / 100
+
+print("the simple interest is : ",simple_intrest)
